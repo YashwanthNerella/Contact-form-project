@@ -1,0 +1,45 @@
+body{
+    font-family: Arial;
+    padding:20px;
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:300px;
+    margin:auto;
+}
+
+input, textarea{
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+#error{
+    color:red;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    margin:10px;
+}
+
+/* Responsive Design */
+
+@media(max-width:600px){
+
+form{
+    width:100%;
+}
+
+}
